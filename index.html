@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+    /* Make background black and center content */
+    body {
+      margin: 0;
+      padding: 0;
+      background: #000000;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: sans-serif;
+    }
+
+    /* Play button circle */
+    .play-button {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 3px solid #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      cursor: pointer;
+    }
+
+    /* Triangle icon inside the circle */
+    .play-button::before {
+      content: "";
+      border-style: solid;
+      border-width: 14px 0 14px 24px;
+      border-color: transparent transparent transparent #ffffff;
+      margin-left: 4px; /* slight push to center visually */
+    }
+  </style>
+</head>
+<body>
+    <a href="./no1.html">
+    <i class="bi bi-play-circle" style="font-size:120px; color:white;"></i>
+  </a>
+    
+</body>
+
+<script>
+
+</script>
+
+</html>

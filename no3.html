@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monkey treat</title>
+    <style>
+        
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;              /* REQUIRED */
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* Main wrapper */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  max-width: 500px;
+  margin: 20px;
+  text-align: center;
+}
+
+/* Image */
+.container img {
+  max-width: 250px;
+  margin-top: -20px;
+margin-bottom: -10px;
+}
+
+/* Button wrapper */
+.btn {
+  display: flex;
+  gap: 25px;
+  margin-top: 5px;
+}
+
+/* Buttons */
+.btn a {
+  text-decoration: none;
+  color: #111;
+  background: #fff;
+  padding: 10px 25px;
+  border-radius: 8px;
+  box-shadow: 0.5rem 1rem 3rem rgba(0, 0, 0, 0.3);
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0.5rem 1.2rem 3.2rem rgba(0, 0, 0, 0.35);
+}
+
+    </style>
+</head>
+<body>
+  <div class="container">
+    <a href="#">
+      <img src="endcode/12.png" alt="Monkey Treat">
+    </a>
+    <h1>Just one small treat… is that really too much to ask? 😢</h1>
+
+    <div class="btn">
+      <a href="https://forms.gle/oJ7zNaWxVEp1GdxH6">Yes</a>
+      <a href="../no4.html">No</a>
+      
+    </div>
+  </div>
+</body>
+</html>
